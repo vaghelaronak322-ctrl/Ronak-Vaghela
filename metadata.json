@@ -1,0 +1,6 @@
+{
+  "name": "What The Flex",
+  "description": "An immersive, luxury streetwear digital lookbook and storefront, featuring bold editorial typography, cinematic parallax scrolling, interactive drop timers, custom mood boards, and lookbooks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
