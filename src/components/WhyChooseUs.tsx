@@ -39,8 +39,8 @@ export default function WhyChooseUs() {
           <span className="text-[10px] font-mono tracking-[0.3em] text-accent uppercase block mb-3">
             TECHNICAL INTEGRITY
           </span>
-          <h2 className="text-3xl md:text-5xl font-sans font-black tracking-tight uppercase leading-none text-zinc-950">
-            WHY WE FLY HIGHER<span className="text-accent">.</span>
+          <h2 className="text-3xl md:text-5xl font-display font-extrabold tracking-tight uppercase leading-none text-zinc-950">
+            WHY WE FLY HIGHER<span className="text-accent font-black">.</span>
           </h2>
           <p className="text-zinc-600 font-sans text-xs md:text-sm mt-4 leading-relaxed">
             Every thread, stitch, and zipper is an intentional design choice. We do not manufacture mass product—we craft structured streetwear statements.
@@ -59,7 +59,7 @@ export default function WhyChooseUs() {
                 {item.icon}
               </div>
               
-              <h3 className="text-lg font-sans font-black tracking-tight text-zinc-950 uppercase group-hover:text-accent transition-colors">
+              <h3 className="text-lg font-display font-extrabold tracking-tight text-zinc-950 uppercase group-hover:text-accent transition-colors">
                 {item.title}
               </h3>
               

@@ -11,8 +11,8 @@ export default function Footer() {
         
         {/* Left Column - Brand identity display */}
         <div className="md:col-span-4 space-y-6">
-          <div className="text-zinc-900 font-sans font-black tracking-[0.15em] text-2xl">
-            WHAT THE FLEX<span className="text-accent">.</span>
+          <div className="text-zinc-900 font-display font-extrabold tracking-[0.05em] text-xl">
+            WHAT THE FLEX<span className="text-accent font-black">.</span>
           </div>
           <p className="font-sans font-light text-xs text-zinc-600 max-w-sm tracking-normal leading-relaxed">
             Premium luxury + raw streetwear statements designed for those who refusal to blend in. Sourced responsibly, crafted painstakingly, delivered priority.

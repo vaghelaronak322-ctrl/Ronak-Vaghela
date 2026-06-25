@@ -43,8 +43,8 @@ export default function HorizontalLookbook({ onProductClick, onAddToCart }: Hori
             <span className="text-[10px] font-mono tracking-[0.3em] text-accent uppercase block mb-3">
               STREETWEAR JOURNAL
             </span>
-            <h2 className="text-3xl md:text-5xl font-sans font-black tracking-tight uppercase leading-none text-zinc-950">
-              INTERACTIVE LOOKBOOK<span className="text-accent">.</span>
+            <h2 className="text-3xl md:text-5xl font-display font-extrabold tracking-tight uppercase leading-none text-zinc-950">
+              INTERACTIVE LOOKBOOK<span className="text-accent font-black">.</span>
             </h2>
           </div>
           
@@ -110,7 +110,7 @@ export default function HorizontalLookbook({ onProductClick, onAddToCart }: Hori
                   <span className="text-[9px] font-mono text-accent tracking-widest uppercase">
                     EDITORIALS: VOL.0{index + 1}
                   </span>
-                  <h3 className="text-xl md:text-2xl font-sans font-black tracking-tight text-white uppercase mt-1">
+                  <h3 className="text-xl md:text-2xl font-display font-extrabold tracking-tight text-white uppercase mt-1">
                     {item.title}
                   </h3>
                   

@@ -40,15 +40,16 @@ export default function Hero({ onExploreClick, onShopClick }: HeroProps) {
       {/* Background Image Container with Smooth Slow Zoom */}
       <div className="absolute inset-0 z-0">
         <motion.div
-          className="w-full h-full bg-cover bg-center mix-blend-multiply"
+          className="w-full h-full bg-cover bg-center"
           style={{ backgroundImage: `url(${HERO_IMAGE})` }}
-          initial={{ scale: 1.15, opacity: 0 }}
-          animate={{ scale: 1, opacity: 0.18 }}
+          initial={{ scale: 1.1, opacity: 0 }}
+          animate={{ scale: 1, opacity: 0.65 }}
           transition={{ duration: 6, ease: "easeOut" }}
         />
-        {/* Gradients to blend top header, bottom, and side visuals */}
-        <div className="absolute inset-0 bg-gradient-to-t from-[#FAF9F6] via-transparent to-white/70" />
-        <div className="absolute inset-0 bg-gradient-to-tr from-accent/15 via-secondary/10 to-transparent" />
+        {/* Gradients to blend top header, bottom, and side visuals with elite glassmorphism feel */}
+        <div className="absolute inset-0 bg-[#FAF9F6]/55 backdrop-blur-[1px]" />
+        <div className="absolute inset-0 bg-gradient-to-t from-[#FAF9F6] via-transparent to-[#FAF9F6]/30" />
+        <div className="absolute inset-0 bg-gradient-to-tr from-accent/10 via-secondary/5 to-transparent" />
       </div>
 
       {/* Floating interactive drops badge */}
@@ -66,7 +67,7 @@ export default function Hero({ onExploreClick, onShopClick }: HeroProps) {
           variants={containerVariants}
           initial="hidden"
           animate="visible"
-          className="text-zinc-950 font-sans font-black tracking-tight text-3xl sm:text-4xl md:text-6xl lg:text-7xl leading-[1.1] max-w-5xl select-none"
+          className="text-zinc-950 font-display font-extrabold tracking-tight text-3xl sm:text-4xl md:text-5xl lg:text-6xl leading-[1.15] max-w-5xl select-none uppercase"
         >
           {/* Line 1 */}
           <div className="block overflow-hidden pb-1 text-zinc-900">

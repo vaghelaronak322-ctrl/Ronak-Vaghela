@@ -36,8 +36,8 @@ export default function FeaturedCollections({ onCollectionSelect }: FeaturedColl
             <span className="text-[10px] font-mono tracking-[0.3em] text-accent uppercase block mb-3">
               CURATED EDITIONS
             </span>
-            <h2 className="text-3xl md:text-5xl font-sans font-black tracking-tight uppercase leading-none text-zinc-950">
-              FEATURED COLLECTIONS<span className="text-accent">.</span>
+            <h2 className="text-3xl md:text-5xl font-display font-extrabold tracking-tight uppercase leading-none text-zinc-950">
+              FEATURED COLLECTIONS<span className="text-accent font-black">.</span>
             </h2>
           </div>
           <p className="text-zinc-600 font-sans text-xs md:text-sm max-w-sm text-left">
@@ -79,7 +79,7 @@ export default function FeaturedCollections({ onCollectionSelect }: FeaturedColl
                     {col.itemCount} PIECES AVAILABLE
                   </span>
                   
-                  <h3 className="text-xl font-sans font-black tracking-tight text-white uppercase mt-2 group-hover:text-accent transition-colors">
+                  <h3 className="text-xl font-display font-extrabold tracking-tight text-white uppercase mt-2 group-hover:text-accent transition-colors">
                     {col.title}
                   </h3>
                   

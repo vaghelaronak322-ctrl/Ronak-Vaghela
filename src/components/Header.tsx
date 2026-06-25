@@ -48,10 +48,10 @@ export default function Header({ cartCount, onCartClick }: HeaderProps) {
         {/* Brand Logo - Oversized Display Typography */}
         <div
           onClick={() => scrollToSection("hero")}
-          className="cursor-pointer text-zinc-950 font-sans font-black tracking-[0.15em] text-lg md:text-xl hover:opacity-80 transition-opacity"
+          className="cursor-pointer text-zinc-950 font-display font-extrabold tracking-[0.05em] text-base sm:text-lg md:text-xl hover:opacity-80 transition-opacity"
           data-cursor="hover"
         >
-          WHAT THE FLEX<span className="text-accent">.</span>
+          WHAT THE FLEX<span className="text-accent font-black">.</span>
         </div>
 
         {/* Desktop Navigation Link items */}
@@ -111,8 +111,8 @@ export default function Header({ cartCount, onCartClick }: HeaderProps) {
         <div className="fixed inset-0 bg-[#FAF9F6] z-50 flex flex-col justify-between p-8 animate-fadeIn">
           {/* Top Panel */}
           <div className="flex items-center justify-between">
-            <div className="text-zinc-950 font-sans font-black tracking-widest text-lg">
-              WHAT THE FLEX<span className="text-accent">.</span>
+            <div className="text-zinc-950 font-display font-extrabold tracking-[0.05em] text-base sm:text-lg">
+              WHAT THE FLEX<span className="text-accent font-black">.</span>
             </div>
             <button
               id="mobile-menu-close-btn"

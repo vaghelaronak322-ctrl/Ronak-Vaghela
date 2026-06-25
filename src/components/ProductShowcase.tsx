@@ -57,8 +57,8 @@ export default function ProductShowcase({
             <span className="text-[10px] font-mono tracking-[0.3em] text-accent uppercase block mb-3">
               SHOP DEPARTMENTS
             </span>
-            <h2 className="text-3xl md:text-5xl font-sans font-black tracking-tight uppercase leading-none select-none text-zinc-950">
-              NEW ARRIVALS<span className="text-accent">.</span>
+            <h2 className="text-3xl md:text-5xl font-display font-extrabold tracking-tight uppercase leading-none select-none text-zinc-950">
+              NEW ARRIVALS<span className="text-accent font-black">.</span>
             </h2>
           </div>
 
@@ -208,7 +208,7 @@ export default function ProductShowcase({
                   <div className="mt-4 flex items-start justify-between gap-4">
                     <div className="flex-1 min-w-0">
                       <p className="text-[9px] font-mono text-zinc-500 uppercase tracking-widest">{p.category}</p>
-                      <h3 className="text-sm font-sans font-black tracking-tight text-zinc-900 uppercase mt-1 group-hover:text-accent transition-colors truncate">
+                      <h3 className="text-sm font-display font-extrabold tracking-tight text-zinc-900 uppercase mt-1 group-hover:text-accent transition-colors truncate">
                         {p.name}
                       </h3>
                     </div>

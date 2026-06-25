@@ -48,8 +48,8 @@ export default function CommunityMarquee() {
         <span className="text-[10px] font-mono tracking-[0.3em] text-accent uppercase inline-flex items-center gap-1.5 justify-center">
           <Instagram size={12} className="text-accent" /> COMMUNITY FEED
         </span>
-        <h2 className="text-3xl md:text-5xl font-sans font-black tracking-tight uppercase leading-none mt-4 select-none text-zinc-950">
-          JOIN 150K+ ENTHUSIASTS<span className="text-accent">.</span>
+        <h2 className="text-3xl md:text-5xl font-display font-extrabold tracking-tight uppercase leading-none mt-4 select-none text-zinc-950">
+          JOIN 150K+ ENTHUSIASTS<span className="text-accent font-black">.</span>
         </h2>
         <p className="text-zinc-600 font-sans text-xs md:text-sm mt-4 max-w-lg mx-auto">
           Share your custom drape using the hashtag <span className="text-zinc-900 font-bold">#WHATTHEFLEX</span> on socials to be featured in our permanent lookup archives.
@@ -60,7 +60,7 @@ export default function CommunityMarquee() {
       <div className="border-y border-zinc-200 py-4 overflow-hidden relative flex">
         <div className="animate-marquee-left whitespace-nowrap">
           {[...MARQUEE_TEXTS, ...MARQUEE_TEXTS].map((text, idx) => (
-            <div key={idx} className="inline-flex items-center gap-4 mx-8 font-sans font-black text-base md:text-xl tracking-widest text-zinc-700 uppercase">
+            <div key={idx} className="inline-flex items-center gap-4 mx-8 font-display font-extrabold text-base md:text-lg tracking-wider text-zinc-700 uppercase">
               <span>{text}</span>
               <Flame size={16} className="text-accent" />
             </div>

@@ -29,8 +29,8 @@ export default function BrandStory() {
             OUR MANIFESTO
           </span>
           
-          <h2 className="text-3xl sm:text-4xl md:text-5xl font-sans font-black tracking-tight leading-tight uppercase max-w-2xl select-none text-zinc-950">
-            CREATED FOR PEOPLE WHO REFUSE TO BLEND IN<span className="text-accent">.</span>
+          <h2 className="text-3xl sm:text-4xl md:text-5xl font-display font-extrabold tracking-tight leading-tight uppercase max-w-2xl select-none text-zinc-950">
+            CREATED FOR PEOPLE WHO REFUSE TO BLEND IN<span className="text-accent font-black">.</span>
           </h2>
 
           <div className="mt-8 space-y-6 text-zinc-600 text-sm md:text-base leading-relaxed font-sans font-light max-w-xl">

@@ -31,8 +31,8 @@ export default function Newsletter() {
           EXCLUSIVE COMMUNIQUE
         </span>
 
-        <h2 className="text-3xl sm:text-4xl md:text-5xl font-sans font-black tracking-tight uppercase leading-tight select-none text-zinc-950">
-          GET EARLY ACCESS TO EVERY DROP<span className="text-accent">.</span>
+        <h2 className="text-3xl sm:text-4xl md:text-5xl font-display font-extrabold tracking-tight uppercase leading-tight select-none text-zinc-950">
+          GET EARLY ACCESS TO EVERY DROP<span className="text-accent font-black">.</span>
         </h2>
         
         <p className="text-zinc-600 font-sans text-xs md:text-sm mt-4 max-w-lg mx-auto leading-relaxed">

@@ -35,8 +35,8 @@ export default function ShopByMood({ onMoodSelect }: ShopByMoodProps) {
           <span className="text-[10px] font-mono tracking-[0.3em] text-accent uppercase inline-flex items-center gap-1.5 justify-center">
             <Sparkles size={11} className="text-accent animate-spin" /> MATCH THE MOOD
           </span>
-          <h2 className="text-3xl md:text-5xl font-sans font-black tracking-tight uppercase leading-none mt-4 select-none text-zinc-950">
-            CHOOSE YOUR FREQUENCY<span className="text-accent">.</span>
+          <h2 className="text-3xl md:text-5xl font-display font-extrabold tracking-tight uppercase leading-none mt-4 select-none text-zinc-950">
+            CHOOSE YOUR FREQUENCY<span className="text-accent font-black">.</span>
           </h2>
           <p className="text-zinc-600 font-sans text-xs md:text-sm mt-4">
             Do not just buy garments. Align with a lifestyle statement. Select a sonic frequency and fit aesthetic below.
@@ -80,7 +80,7 @@ export default function ShopByMood({ onMoodSelect }: ShopByMoodProps) {
                     <Eye size={12} className="text-zinc-500 group-hover:text-accent transition-colors" />
                   </div>
 
-                  <h3 className="text-2xl font-sans font-black tracking-tight text-white uppercase mt-2 group-hover:translate-x-1.5 transition-transform duration-300">
+                  <h3 className="text-2xl font-display font-extrabold tracking-tight text-white uppercase mt-2 group-hover:translate-x-1.5 transition-transform duration-300">
                     {mood.title}
                   </h3>
 

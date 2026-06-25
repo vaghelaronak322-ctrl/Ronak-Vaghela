@@ -101,7 +101,7 @@ export default function ProductDetailModal({ product, onClose, onAddToCart }: Pr
                   {product.category}
                 </span>
                 
-                <h3 className="text-xl md:text-2xl font-sans font-black tracking-tight text-zinc-950 uppercase mt-2">
+                <h3 className="text-xl md:text-2xl font-display font-extrabold tracking-tight text-zinc-950 uppercase mt-2">
                   {product.name}
                 </h3>
 
