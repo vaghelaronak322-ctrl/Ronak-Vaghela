@@ -45,13 +45,18 @@ export default function Header({ cartCount, onCartClick }: HeaderProps) {
           <Menu size={22} />
         </button>
 
-        {/* Brand Logo - Oversized Display Typography */}
+        {/* Brand Logo - Highlighted Block Typography */}
         <div
           onClick={() => scrollToSection("hero")}
-          className="cursor-pointer text-zinc-950 font-display font-extrabold tracking-[0.05em] text-base sm:text-lg md:text-xl hover:opacity-80 transition-opacity"
+          className="cursor-pointer flex items-center gap-1.5 hover:opacity-90 transition-all select-none"
           data-cursor="hover"
         >
-          WHAT THE FLEX<span className="text-accent font-black">.</span>
+          <span className="text-zinc-950 font-display font-extrabold tracking-tight text-sm sm:text-base uppercase">
+            WHAT THE
+          </span>
+          <span className="bg-accent text-white px-2 py-0.5 rounded font-display font-black text-sm sm:text-base tracking-tight uppercase shadow-sm">
+            FLEX
+          </span>
         </div>
 
         {/* Desktop Navigation Link items */}
@@ -111,8 +116,13 @@ export default function Header({ cartCount, onCartClick }: HeaderProps) {
         <div className="fixed inset-0 bg-[#FAF9F6] z-50 flex flex-col justify-between p-8 animate-fadeIn">
           {/* Top Panel */}
           <div className="flex items-center justify-between">
-            <div className="text-zinc-950 font-display font-extrabold tracking-[0.05em] text-base sm:text-lg">
-              WHAT THE FLEX<span className="text-accent font-black">.</span>
+            <div className="flex items-center gap-1.5 select-none">
+              <span className="text-zinc-950 font-display font-extrabold tracking-tight text-sm sm:text-base uppercase">
+                WHAT THE
+              </span>
+              <span className="bg-accent text-white px-2 py-0.5 rounded font-display font-black text-sm sm:text-base tracking-tight uppercase shadow-sm">
+                FLEX
+              </span>
             </div>
             <button
               id="mobile-menu-close-btn"

@@ -67,10 +67,10 @@ export default function Hero({ onExploreClick, onShopClick }: HeroProps) {
           variants={containerVariants}
           initial="hidden"
           animate="visible"
-          className="text-zinc-950 font-display font-extrabold tracking-tight text-3xl sm:text-4xl md:text-5xl lg:text-6xl leading-[1.15] max-w-5xl select-none uppercase"
+          className="font-display font-extrabold tracking-tight select-none uppercase max-w-4xl"
         >
           {/* Line 1 */}
-          <div className="block overflow-hidden pb-1 text-zinc-900">
+          <div className="block overflow-hidden pb-1 text-zinc-900 text-2xl sm:text-3xl md:text-4xl lg:text-5xl leading-[1.2]">
             {titleLine1.split("").map((char, index) => (
               <motion.span
                 key={`l1-${index}`}
@@ -82,8 +82,8 @@ export default function Hero({ onExploreClick, onShopClick }: HeroProps) {
             ))}
           </div>
 
-          {/* Line 2 with highlight text */}
-          <div className="block overflow-hidden text-accent">
+          {/* Line 2 with highlight text - Styled smaller */}
+          <div className="block overflow-hidden text-accent text-lg sm:text-xl md:text-2xl lg:text-3xl leading-[1.2] mt-2">
             {titleLine2.split("").map((char, index) => (
               <motion.span
                 key={`l2-${index}`}
