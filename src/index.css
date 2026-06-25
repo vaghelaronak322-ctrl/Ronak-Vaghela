@@ -5,10 +5,10 @@
   --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
   --font-display: "Space Grotesk", sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
-  --color-accent: #FF5200;
-  --color-accent-hover: #E04800;
-  --color-secondary: #004BFF;
-  --color-secondary-hover: #003ECC;
+  --color-accent: #A88C74;
+  --color-accent-hover: #8F755E;
+  --color-secondary: #6B7D73;
+  --color-secondary-hover: #54635B;
 }
 
 /* Base custom scrollbar controls and animations */

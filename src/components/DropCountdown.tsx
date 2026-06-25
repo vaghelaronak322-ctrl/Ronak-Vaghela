@@ -34,13 +34,13 @@ export default function DropCountdown() {
       <div className="max-w-7xl mx-auto px-4 md:px-8 flex flex-col md:flex-row items-center justify-between gap-4 text-xs font-mono">
         
         {/* Left Side: Pulse Alert */}
-        <div className="flex items-center gap-2 tracking-widest text-blue-100">
+        <div className="flex items-center gap-2 tracking-widest text-zinc-100">
           <span className="relative flex h-2 w-2">
             <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-white opacity-75"></span>
             <span className="relative inline-flex rounded-full h-2 w-2 bg-white"></span>
           </span>
           <span className="text-white font-bold uppercase">NEXT DROP #04</span>
-          <span className="hidden sm:inline text-blue-400">|</span>
+          <span className="hidden sm:inline text-white/40">|</span>
           <span className="hidden sm:inline uppercase text-[10px] text-white flex items-center gap-1">
             <Flame size={12} className="text-white" /> ONLY 50 PIECES PER ITEM
           </span>
@@ -48,7 +48,7 @@ export default function DropCountdown() {
 
         {/* Center Side: Countdown Ticker */}
         <div className="flex items-center gap-3">
-          <span className="text-[10px] tracking-wider text-blue-200 uppercase">RELEASING IN</span>
+          <span className="text-[10px] tracking-wider text-zinc-200 uppercase">RELEASING IN</span>
           <div className="flex items-center gap-1.5 font-bold text-sm">
             <div className="bg-white text-secondary px-2 py-0.5 rounded shadow-sm font-black">
               {formatNum(timeLeft.hours)}
@@ -65,7 +65,7 @@ export default function DropCountdown() {
         </div>
 
         {/* Right Side: Limited Status */}
-        <div className="flex items-center gap-4 text-blue-100 text-[10px] tracking-widest">
+        <div className="flex items-center gap-4 text-zinc-100 text-[10px] tracking-widest">
           <div className="flex items-center gap-1">
             <span className="text-white">★</span>
             <span>4.9 RATING</span>
